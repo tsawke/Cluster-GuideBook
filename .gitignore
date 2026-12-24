@@ -1,0 +1,14 @@
+*.log
+*.out
+*.err
+.env
+.env.*
+*.pem
+*.key
+*.ipynb_checkpoints/
+.ssh/
+private/
+*.html
+*.pdf
+*.dmp
+.chrome*/
